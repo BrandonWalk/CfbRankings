@@ -1,4 +1,4 @@
-Current Rankings
+# Current Rankings
 
 Indiana, 11–0  
 Ohio State, 11–0  
